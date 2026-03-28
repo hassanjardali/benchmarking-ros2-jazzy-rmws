@@ -6,3 +6,5 @@
 # scripts/monitor.sh
 /monitor_*.txt
 *.log
+
+**/__pycache__/

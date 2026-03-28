@@ -1,0 +1,155 @@
+=== Latency Report [13:08:28] ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  1952us  p95=  2148us  p99=  2308us  min= 1153us  max=  2764us  n=200
+  /camera_2/image_raw                     avg=  2394us  p95=  3377us  p99=  3710us  min= 1364us  max=  3739us  n=200
+  /camera_3/image_raw                     avg=  4504us  p95=  5206us  p99=  5399us  min= 3079us  max=  5518us  n=200
+  /camera_4/image_raw                     avg=  2500us  p95=  3402us  p99=  3626us  min= 1509us  max=  3704us  n=200
+  /camera_5/image_raw                     avg=  1938us  p95=  2093us  p99=  2140us  min= 1621us  max=  2273us  n=200
+  /camera_6/image_raw                     avg=  2439us  p95=  3400us  p99=  4011us  min= 1591us  max=  4104us  n=200
+  /lidar_1/points                         avg=  1669us  p95=  2907us  p99=  3139us  min=  937us  max=  3345us  n=200
+  /lidar_2/points                         avg=  1714us  p95=  3197us  p99=  3931us  min= 1001us  max=  3994us  n=200
+  /lidar_3/points                         avg=  1605us  p95=  3063us  p99=  3861us  min=  986us  max=  4125us  n=200
+
+
+
+2 - way faster
+
+=== Latency Report [13:09:22] ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  1821us  p95=  2250us  p99=  2983us  min= 1094us  max=  5162us  n=200
+  /camera_2/image_raw                     avg=  2211us  p95=  3144us  p99=  3938us  min= 1038us  max=  4557us  n=200
+  /camera_3/image_raw                     avg=  3282us  p95=  4312us  p99=  4742us  min= 1399us  max=  5007us  n=200
+  /camera_4/image_raw                     avg=  2837us  p95=  3871us  p99=  5055us  min= 1269us  max=  5207us  n=200
+  /camera_5/image_raw                     avg=  1865us  p95=  2378us  p99=  3365us  min= 1127us  max=  3838us  n=200
+  /camera_6/image_raw                     avg=  2395us  p95=  3523us  p99=  4086us  min= 1144us  max=  4145us  n=200
+  /lidar_1/points                         avg=  1584us  p95=  2249us  p99=  2443us  min=  921us  max=  2466us  n=200
+  /lidar_2/points                         avg=  1605us  p95=  2403us  p99=  2692us  min= 1028us  max=  2781us  n=200
+  /lidar_3/points                         avg=  1605us  p95=  2340us  p99=  3098us  min=  875us  max=  3375us  n=200
+
+
+3 - more stable and faster
+
+=== Latency Report [13:16:05] ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  1737us  p95=  2132us  p99=  2331us  min= 1028us  max=  2887us  n=200
+  /camera_2/image_raw                     avg=  1778us  p95=  2118us  p99=  2279us  min= 1122us  max=  2754us  n=200
+  /camera_3/image_raw                     avg=  1730us  p95=  2074us  p99=  2139us  min= 1056us  max=  2579us  n=200
+  /camera_4/image_raw                     avg=  1732us  p95=  2104us  p99=  2178us  min=  940us  max=  2817us  n=200
+  /camera_5/image_raw                     avg=  1760us  p95=  2124us  p99=  2199us  min= 1094us  max=  2478us  n=200
+  /camera_6/image_raw                     avg=  1745us  p95=  2149us  p99=  2245us  min= 1014us  max=  2269us  n=200
+  /lidar_1/points                         avg=  1110us  p95=  1287us  p99=  1484us  min=  749us  max=  1713us  n=200
+  /lidar_2/points                         avg=  1132us  p95=  1413us  p99=  1621us  min=  834us  max=  1759us  n=200
+  /lidar_3/points                         avg=  1102us  p95=  1365us  p99=  1528us  min=  852us  max=  1591us  n=200
+  
+  
+4 - cyclone . less stable then the last one : 
+=== Latency Report [13:22:14] ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  2121us  p95=  2381us  p99=  2600us  min= 1481us  max=  3311us  n=200
+  /camera_2/image_raw                     avg=  2119us  p95=  2338us  p99=  2917us  min= 1667us  max=  3376us  n=200
+  /camera_3/image_raw                     avg=  2086us  p95=  2361us  p99=  2466us  min= 1237us  max=  2729us  n=200
+  /camera_4/image_raw                     avg=  2107us  p95=  2395us  p99=  2752us  min= 1590us  max=  3396us  n=200
+  /camera_5/image_raw                     avg=  2080us  p95=  2310us  p99=  2398us  min= 1771us  max=  2923us  n=200
+  /camera_6/image_raw                     avg=  2094us  p95=  2355us  p99=  2666us  min= 1356us  max=  2831us  n=200
+  /lidar_1/points                         avg=  1319us  p95=  1595us  p99=  1787us  min=  960us  max=  2024us  n=200
+  /lidar_2/points                         avg=  1320us  p95=  1506us  p99=  1666us  min=  846us  max=  1712us  n=200
+  /lidar_3/points                         avg=  1305us  p95=  1525us  p99=  1623us  min=  901us  max=  1739us  n=200
+
+
+5  - cyclioe dds shm 
+
+=== Latency Report [13:28:40] ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  1816us  p95=  3645us  p99=  3848us  min= 1075us  max=  3890us  n=200
+  /camera_2/image_raw                     avg=  1790us  p95=  3549us  p99=  3723us  min= 1022us  max=  3734us  n=200
+  /camera_3/image_raw                     avg=  1803us  p95=  3694us  p99=  3911us  min=  959us  max=  4144us  n=200
+  /camera_4/image_raw                     avg=  1743us  p95=  3647us  p99=  3882us  min= 1012us  max=  3926us  n=200
+  /camera_5/image_raw                     avg=  1794us  p95=  3566us  p99=  3853us  min=  891us  max=  4110us  n=200
+  /camera_6/image_raw                     avg=  1858us  p95=  3632us  p99=  3965us  min= 1003us  max=  4345us  n=200
+  /lidar_1/points                         avg=  1127us  p95=  2216us  p99=  2312us  min=  699us  max=  2432us  n=200
+  /lidar_2/points                         avg=  1165us  p95=  2259us  p99=  2372us  min=  793us  max=  2385us  n=200
+  /lidar_3/points                         avg=  1119us  p95=  2230us  p99=  2415us  min=  723us  max=  2423us  n=200
+
+6 - 
+=== Latency Report [13:30:09] ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  1865us  p95=  3539us  p99=  3672us  min=  990us  max=  3941us  n=200
+  /camera_2/image_raw                     avg=  1913us  p95=  3624us  p99=  3749us  min=  897us  max=  3754us  n=200
+  /camera_3/image_raw                     avg=  1881us  p95=  3584us  p99=  3657us  min=  971us  max=  3722us  n=200
+  /camera_4/image_raw                     avg=  1946us  p95=  3537us  p99=  3669us  min=  910us  max=  3677us  n=200
+  /camera_5/image_raw                     avg=  1852us  p95=  3516us  p99=  3684us  min=  948us  max=  4374us  n=200
+  /camera_6/image_raw                     avg=  1952us  p95=  3569us  p99=  3682us  min=  934us  max=  3764us  n=200
+  /lidar_1/points                         avg=  1157us  p95=  2299us  p99=  2368us  min=  693us  max=  2380us  n=200
+  /lidar_2/points                         avg=  1208us  p95=  2317us  p99=  2397us  min=  711us  max=  2409us  n=200
+  /lidar_3/points                         avg=  1172us  p95=  2290us  p99=  2416us  min=  751us  max=  2425us  n=200
+
+
+7- 
+cd "$BENCH_WS"
+source "$BENCH_WS/install/setup.bash"
+source "$BENCH_WS/scripts/source_shm.sh"
+ros2 run sensor_sim_cpp subscribers_shm
+-> 
+=== SHM Latency Report [13:32:05]  RMW: rmw_fastrtps_cpp ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  2969us  p95=  3356us  p99=  3528us  min= 1974us  max=  3645us  n=200
+  /camera_2/image_raw                     avg=  2941us  p95=  3336us  p99=  3958us  min= 1980us  max=  5546us  n=200
+  /camera_3/image_raw                     avg=  2998us  p95=  3338us  p99=  3721us  min= 2114us  max=  5375us  n=200
+  /camera_4/image_raw                     avg=  2925us  p95=  3350us  p99=  3605us  min= 2052us  max=  3620us  n=200
+  /camera_5/image_raw                     avg=  2951us  p95=  3329us  p99=  3587us  min= 2008us  max=  3779us  n=200
+  /camera_6/image_raw                     avg=  2912us  p95=  3354us  p99=  3587us  min= 2020us  max=  3594us  n=200
+  /lidar_1/points                         avg=   860us  p95=  1070us  p99=  1335us  min=  586us  max=  1536us  n=200
+  /lidar_2/points                         avg=   878us  p95=  1078us  p99=  1532us  min=  688us  max=  1772us  n=200
+  /lidar_3/points                         avg=   890us  p95=  1218us  p99=  1958us  min=  611us  max=  2003us  n=200
+
+
+8- 
+cd "$BENCH_WS"
+source "$BENCH_WS/install/setup.bash"
+source "$BENCH_WS/scripts/source_shm_racing.sh"
+ros2 run sensor_sim_cpp subscribers_shm
+=== SHM Latency Report [13:36:03]  RMW: rmw_fastrtps_cpp ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  3087us  p95=  3408us  p99=  3943us  min= 2321us  max=  4258us  n=200
+  /camera_2/image_raw                     avg=  3086us  p95=  3466us  p99=  3717us  min= 2141us  max=  5841us  n=200
+  /camera_3/image_raw                     avg=  3072us  p95=  3423us  p99=  3562us  min= 2307us  max=  3593us  n=200
+  /camera_4/image_raw                     avg=  3063us  p95=  3453us  p99=  3517us  min= 2243us  max=  3572us  n=200
+  /camera_5/image_raw                     avg=  3069us  p95=  3432us  p99=  3512us  min= 2116us  max=  3553us  n=200
+  /camera_6/image_raw                     avg=  3106us  p95=  3449us  p99=  3536us  min= 2203us  max=  5618us  n=200
+  /lidar_1/points                         avg=   870us  p95=  1148us  p99=  1763us  min=  677us  max=  1836us  n=200
+  /lidar_2/points                         avg=   849us  p95=   985us  p99=  1551us  min=  610us  max=  1591us  n=200
+  /lidar_3/points                         avg=   852us  p95=   973us  p99=  1475us  min=  628us  max=  1485us  n=200
+
+
+9- 
+cd "$BENCH_WS"
+source "$BENCH_WS/install/setup.bash"
+source "$BENCH_WS/scripts/source_iceoryx.sh"
+ros2 run sensor_sim_cpp subscribers -- no data
+
+10 - 
+
+best in ros -> iceoryx fixed:
+=== SHM Latency Report [13:38:06]  RMW: rmw_iceoryx_cpp ===
+  green < 200us   yellow < 1ms   red >= 1ms
+  topic                                        avg       p95       p99    min      max  n
+  /camera_1/image_raw                     avg=  1544us  p95=  2019us  p99=  2199us  min=  969us  max=  3613us  n=200
+  /camera_2/image_raw                     avg=  1550us  p95=  2041us  p99=  4599us  min=  993us  max=  4660us  n=200
+  /camera_3/image_raw                     avg=  1552us  p95=  2124us  p99=  4031us  min=  965us  max=  4506us  n=200
+  /camera_4/image_raw                     avg=  1515us  p95=  1997us  p99=  3028us  min= 1004us  max=  5028us  n=200
+  /camera_5/image_raw                     avg=  1555us  p95=  2039us  p99=  3141us  min=  945us  max=  3681us  n=200
+  /camera_6/image_raw                     avg=  1524us  p95=  2019us  p99=  2188us  min=  950us  max=  2828us  n=200
+  /lidar_1/points                         avg=   457us  p95=   586us  p99=   685us  min=  254us  max=   731us  n=200
+  /lidar_2/points                         avg=   454us  p95=   587us  p99=   732us  min=  275us  max=   769us  n=200
+  /lidar_3/points                         avg=   457us  p95=   591us  p99=   675us  min=  271us  max=   707us  n=200
+
+
+

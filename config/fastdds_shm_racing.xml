@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+
+  <!--
+    Racing-style SHM profile vs. config/fastdds_shm.xml baseline:
+    - 1 GB segment, larger port queue (1024)
+    - Explicit KEEP_LAST depth 1 on pub/sub topic QoS
+    - Tuned alongside ~380 MB/s sensor aggregate in sensor_sim_cpp
+  -->
+
+  <transport_descriptors>
+    <transport_descriptor>
+      <transport_id>shm_transport</transport_id>
+      <type>SHM</type>
+      <segment_size>1073741824</segment_size>
+      <maxMessageSize>33554432</maxMessageSize>
+      <port_queue_capacity>1024</port_queue_capacity>
+    </transport_descriptor>
+  </transport_descriptors>
+
+  <participant profile_name="default_participant" is_default_profile="true">
+    <rtps>
+      <userTransports>
+        <transport_id>shm_transport</transport_id>
+      </userTransports>
+      <useBuiltinTransports>true</useBuiltinTransports>
+    </rtps>
+  </participant>
+
+  <publisher profile_name="default_pub" is_default_profile="true">
+    <topic>
+      <historyQos>
+        <kind>KEEP_LAST</kind>
+        <depth>1</depth>
+      </historyQos>
+    </topic>
+    <qos>
+      <reliability><kind>BEST_EFFORT</kind></reliability>
+      <durability><kind>VOLATILE</kind></durability>
+      <publishMode><kind>ASYNCHRONOUS</kind></publishMode>
+    </qos>
+    <historyMemoryPolicy>PREALLOCATED_WITH_REALLOC</historyMemoryPolicy>
+  </publisher>
+
+  <subscriber profile_name="default_sub" is_default_profile="true">
+    <topic>
+      <historyQos>
+        <kind>KEEP_LAST</kind>
+        <depth>1</depth>
+      </historyQos>
+    </topic>
+    <qos>
+      <reliability><kind>BEST_EFFORT</kind></reliability>
+      <durability><kind>VOLATILE</kind></durability>
+    </qos>
+    <historyMemoryPolicy>PREALLOCATED_WITH_REALLOC</historyMemoryPolicy>
+  </subscriber>
+
+</profiles>
